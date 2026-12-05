@@ -494,3 +494,9 @@ html body .hl-app.hl-app .widgets-slot-times-section .widgets-time-slots li.widg
   flex:0 0 50% !important; width:50% !important; max-width:50% !important; min-height:100% !important; height:auto !important;
   display:flex !important; align-items:center !important; justify-content:center !important; position:static !important; padding:0 !important; line-height:1.2 !important;
 }
+
+/* Mensagens de validação que o calendário entrega em inglês: troca pelo texto em português. */
+html body [id^="el__email"] #error-container.error,
+html body [id^="terms_and_conditions_error"].error{font-size:0 !important;line-height:0 !important}
+html body [id^="el__email"] #error-container.error::after{content:"Informe um e-mail válido";font-size:14px;line-height:1.4;display:block}
+html body [id^="terms_and_conditions_error"].error::after{content:"Marque a caixa acima para concordar e continuar";font-size:14px;line-height:1.4;display:block}
