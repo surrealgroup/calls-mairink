@@ -1,0 +1,57 @@
+{
+  "imagem": "https://calls.grupomairink.com.br/cartao/banner-1200x630.jpg?v=1",
+  "destinos": {
+    "meet": {
+      "param": "m",
+      "base": "https://meet.google.com/",
+      "uso": "codigo da sala do Google Meet"
+    },
+    "remarcar": {
+      "param": "e",
+      "base": "https://api.leadconnectorhq.com/widget/booking/mPmDv2ABcTOzc0YOwyDA?event_id=",
+      "uso": "id do compromisso no GHL"
+    },
+    "cancelar": {
+      "param": "e",
+      "base": "https://msgsndr.com/widget/cancel-booking?event_id=",
+      "uso": "id do compromisso no GHL"
+    }
+  },
+  "cartoes": [
+    {
+      "slug": "confirmada",
+      "objetivo": "Confirmar o horario reservado e levar a pessoa a chamada",
+      "destino": "meet",
+      "titulo": "Reunião confirmada · Grupo Mairink",
+      "resumo": "Seu horário com Gustavo Mairink está reservado. Toque para ver data, hora e o link da chamada no Google Meet."
+    },
+    {
+      "slug": "lembrete",
+      "objetivo": "Lembrar a reuniao proxima (24h e 1h antes)",
+      "destino": "meet",
+      "titulo": "Lembrete da sua reunião · Grupo Mairink",
+      "resumo": "Sua reunião com Gustavo Mairink está chegando. Toque para ver o horário e entrar na chamada pelo Google Meet."
+    },
+    {
+      "slug": "reuniao",
+      "objetivo": "Entrar na chamada na hora (5 min antes)",
+      "destino": "meet",
+      "titulo": "Entre na sua reunião · Grupo Mairink",
+      "resumo": "É a hora. Toque para entrar agora na chamada com Gustavo Mairink pelo Google Meet."
+    },
+    {
+      "slug": "remarcar",
+      "objetivo": "Escolher novo dia e horario",
+      "destino": "remarcar",
+      "titulo": "Remarcar sua reunião · Grupo Mairink",
+      "resumo": "Precisa de outro horário? Toque para escolher uma nova data e horário com Gustavo Mairink."
+    },
+    {
+      "slug": "cancelar",
+      "objetivo": "Cancelar e liberar o horario",
+      "destino": "cancelar",
+      "titulo": "Cancelar sua reunião · Grupo Mairink",
+      "resumo": "Não vai conseguir participar? Toque para cancelar e liberar o horário, ou remarque em poucos cliques."
+    }
+  ]
+}
