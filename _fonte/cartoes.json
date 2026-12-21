@@ -1,5 +1,5 @@
 {
-  "imagem": "https://calls.grupomairink.com.br/cartao/banner-1200x630.jpg?v=1",
+  "imagem": "https://calls.grupomairink.com.br/cartao/thumb-quadrada-800.jpg",
   "destinos": {
     "meet": {
       "param": "m",
@@ -53,5 +53,8 @@
       "titulo": "Cancelar sua reunião · Grupo Mairink",
       "resumo": "Não vai conseguir participar? Toque para cancelar e liberar o horário, ou remarque em poucos cliques."
     }
-  ]
+  ],
+  "imagem_largura": 800,
+  "imagem_altura": 800,
+  "twitter_card": "summary"
 }

@@ -17,7 +17,7 @@ if erros:
 for c in cfg["cartoes"]:
     d = cfg["destinos"][c["destino"]]
     h = (tpl.replace("@T@", c["titulo"]).replace("@R@", c["resumo"]).replace("@S@", c["slug"])
-            .replace("@I@", cfg["imagem"]).replace("@P@", d["param"]).replace("@D@", d["base"]))
+            .replace("@I@", cfg["imagem"]).replace("@W@", str(cfg["imagem_largura"])).replace("@H@", str(cfg["imagem_altura"])).replace("@C@", cfg["twitter_card"]).replace("@P@", d["param"]).replace("@D@", d["base"]))
     os.makedirs(os.path.join(RAIZ, c["slug"]), exist_ok=True)
     open(os.path.join(RAIZ, c["slug"], "index.html"), "w", encoding="utf-8").write(h)
     print("ok", c["slug"])

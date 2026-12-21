@@ -6,7 +6,7 @@ Para criar ou alterar um cartão: edite `cartoes.json`, rode `python3 _fonte/ger
 Nunca edite os `index.html` dos cartões à mão.
 
 ## Regras (o gerador bloqueia o que quebrar)
-- Imagem 1200x630 (1,91:1), leve, URL absoluta https, a mesma em todos os cartões.
+- Agenda (`/`, único link enviado à mão): banner grande 1200x630 (1,91:1). Cartões automáticos (confirmada, lembrete, reuniao, remarcar, cancelar): miniatura quadrada 800x800 (`cartao/thumb-quadrada-800.jpg`), o formato que o STEVO entrega. Imagens leves, URL absoluta https.
 - Título até 60 caracteres: "<Ação> · Grupo Mairink". Resumo até 125 caracteres, diz o que acontece ao tocar.
 - Sem travessão. PT-BR. Sem dado pessoal na URL: só o código da sala (`?m=`) ou o id do compromisso (`?e=`).
 - O código é validado (letras, números, `-`, `_`, 8 a 40) antes do redirecionamento; sem código, abre a agenda.
